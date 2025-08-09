@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Connect Dashboard</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./dash.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">🎟 Event Connect</div>
+      <div class="user-info">
+        <i class="fa-solid fa-user"></i>
+        <span>User</span>
+      </div>
+    </header>
+
+    <div class="dashboard">
+      <aside class="sidebar">
+        <ul>
+          <li id="upcoming-events">
+            <i class="fa-solid fa-calendar-days"></i> Upcoming Events
+          </li>
+          <li id="my-bookings">
+            <i class="fa-solid fa-ticket"></i> My Bookings
+          </li>
+          <li><i class="fa-solid fa-user"></i> Profile</li>
+          <li><i class="fa-solid fa-gear"></i> Settings</li>
+          <li id="create-event">
+            <i class="fa-solid fa-plus"></i> Create Event
+          </li>
+          <li id="logout-btn">
+            <i class="fa-solid fa-right-from-bracket"></i> Logout
+          </li>
+        </ul>
+      </aside>
+
+      <main class="content">
+        <h2>Welcome to Event Connect</h2>
+
+        <label for="filter-date">Filter events on or after:</label>
+        <input type="date" id="filter-date" />
+
+        <div class="events-container" id="events-container">
+          <p>Select "Upcoming Events" to see available events.</p>
+        </div>
+        <div class="bookings-container" id="bookings-container"></div>
+      </main>
+    </div>
+
+    <!-- Register Modal -->
+    <div id="register-modal" class="modal hidden">
+      <div class="modal-content">
+        <h3 id="modal-event-title">Register for Event</h3>
+
+        <label for="area-select">Choose Area:</label>
+        <select id="area-select"></select>
+
+        <div id="registration-form" class="hidden">
+          <label for="user-name">Name:</label>
+          <input type="text" id="user-name" required />
+
+          <label for="num-persons">No. of Persons:</label>
+          <input type="number" id="num-persons" min="1" value="1" required />
+
+          <label for="time-select">Time:</label>
+          <select id="time-select">
+            <option value="">Select Time</option>
+            <option value="10:00 AM">10:00 AM</option>
+            <option value="02:00 PM">02:00 PM</option>
+            <option value="06:00 PM">06:00 PM</option>
+            <option value="09:00 PM">09:00 PM</option>
+          </select>
+
+          <p>Entry Fee per Person: ₹<span id="entry-fee">100</span></p>
+          <p>Total Fee: ₹<span id="total-fee">100</span></p>
+
+          <button id="final-register-btn">Register</button>
+        </div>
+
+        <button id="close-modal">Close</button>
+      </div>
+    </div>
+
+    <!-- Create Event Modal -->
+    <div id="create-event-modal" class="modal hidden">
+      <div class="modal-content">
+        <h3>Create New Event</h3>
+
+        <label>Event Title:</label>
+        <input type="text" id="new-title" required />
+
+        <label>Date:</label>
+        <input type="date" id="new-date" required />
+
+        <label>Location:</label>
+        <input type="text" id="new-location" required />
+
+        <label>Image URL:</label>
+        <input
+          type="text"
+          id="new-image"
+          placeholder="https://example.com/poster.jpg"
+        />
+
+        <label>Areas (comma-separated):</label>
+        <input type="text" id="new-areas" placeholder="Venue A, Venue B" />
+
+        <button id="add-event-btn">Add Event</button>
+        <button id="cancel-create-event">Cancel</button>
+      </div>
+    </div>
+
+    <script src="./dash.js"></script>
+  </body>
+</html>

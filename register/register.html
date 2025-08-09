@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register – Event Connect</title>
+    <link rel="stylesheet" href="./rehister.css" />
+  </head>
+  <body>
+    <div class="bg-container"></div>
+    <div class="form-card">
+      <h2>Create Your Account</h2>
+      <form id="registerForm">
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" required />
+          <small class="error-message"></small>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" required />
+          <small class="error-message"></small>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" required />
+          <small class="error-message"></small>
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" required />
+          <small class="error-message"></small>
+        </div>
+        <button type="submit" class="submit-btn">Register</button>
+        <p class="back-link"><a href="../index.html">← Back to Home</a></p>
+      </form>
+    </div>
+    <script src="./register.js"></script>
+  </body>
+</html>

@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body, html {
+  height: 100%;
+  font-family: 'Inter', sans-serif;
+  position: relative;
+}
+.bg-container {
+  background: url('https://images.pexels.com/photos/3184450/pexels-photo-3184450.jpeg') center/cover no-repeat;
+  filter: brightness(0.6);
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.form-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  padding: 40px 30px;
+  max-width: 400px;
+  margin: auto;
+  top: 50%;
+  transform: translateY(-50%);
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  text-align: center;
+}
+.form-card h2 {
+  color: #333;
+  margin-bottom: 24px;
+  font-weight: 600;
+}
+.form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  color: #555;
+}
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccd1e0;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+.form-group input:focus {
+  border-color: #4a90e2;
+  outline: none;
+}
+.error-message {
+  color: #e74c3c;
+  font-size: 0.8rem;
+  margin-top: 4px;
+  display: none;
+}
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #4a90e2;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.submit-btn:hover {
+  background-color: #3b7fc4;
+}
+.back-link {
+  margin-top: 16px;
+  font-size: 0.9rem;
+}
+.back-link a {
+  color: #4a90e2;
+  text-decoration: none;
+}
+.back-link a:hover {
+  text-decoration: underline;
+}
